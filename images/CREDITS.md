@@ -2141,3 +2141,116 @@ Each licence was re-checked through the Commons API when the file was downloaded
 | sac | Carp cooked in a sač.jpg | User:Ancula | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | https://commons.wikimedia.org/wiki/File:Carp_cooked_in_a_sa%C4%8D.jpg | Wikipedia lead image |
 | maboke | Maboké 3.jpg | Zakalingba | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Mabok%C3%A9_3.jpg | Wikipedia lead image |
 | sabaayad | Djiboutian rice (bariis) and fish (kalluun), Liver (beerka) with vegetable also (Sabaayad) pancakes.jpg | Skilla1st | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Djiboutian_rice_(bariis)_and_fish_(kalluun),_Liver_(beerka)_with_vegetable_also_(Sabaayad)_pancakes.jpg | Wikipedia lead image |
+| chicken-chettinad | Chicken Chettinad.jpg | Thamizhpparithi Maari | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Chicken_Chettinad.jpg |
+| kothu-parotta | Kothu Parotta.jpg | Nittu22 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Kothu_Parotta.jpg |
+| kuzhi-paniyaram | Kuzhi Paniyaram.jpg | Ishwar | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Kuzhi_Paniyaram.jpg |
+| idiyappam-with-vellai-kurma | Idiyappam.jpg | Sundar | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Idiyappam.jpg |
+| karimeen-pollichathu | Karimeen Pollichathu.jpg | Anupama1002 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Karimeen_Pollichathu.jpg |
+| pathiri | Pathiri.jpg | cl3m | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Pathiri.jpg |
+| pazham-pori | Pazham Pori.jpg | Ayshamarjana | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Pazham_Pori.jpg |
+| unniyappam | Unniyappam.jpg | Riyaz Ahamed at Malayalam Wikipedia | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5) | https://commons.wikimedia.org/wiki/File:Unniyappam.jpg |
+| chicken-ghee-roast | Chicken Ghee Roast.jpg | TabassumJawed | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Chicken_Ghee_Roast.jpg |
+| pandi-curry | Pandi Curry.jpg | Rupak76 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Pandi_Curry.jpg |
+| benne-masala-dosa | Benne Masala Dosa.jpg | Bhavana Homecook | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Benne_Masala_Dosa.jpg |
+| goli-baje | Goli Baje.jpg | Alok Saldanha | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Goli_Baje.jpg |
+| mangalore-buns | Mangalore Buns.jpg | Yakshitha | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Mangalore_Buns.jpg |
+| puliyogare | Puliyogare.jpg | Unknown | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | https://commons.wikimedia.org/wiki/File:Puliyogare.jpg |
+| dharwad-peda | Dharwad pedha.jpg | Maharana7573 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Dharwad_pedha.jpg |
+| obbattu | Holige.jpg | Aparna Rao 72 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Holige.jpg |
+| pesarattu-with-upma | Pesarattu.jpg | Ryallabandi at en.wikipedia | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Pesarattu.jpg |
+| punugulu | Punugulu.jpg | Sojanya | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Punugulu.jpg |
+| sarva-pindi | Sarvapindi.jpg | Shirishakatta | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Sarvapindi.jpg |
+| double-ka-meetha | Double ka meetha.jpg | Maharana7573 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Double_ka_meetha.jpg |
+| shorshe-ilish | Shorshe Ilish.jpg | Kirti Poddar | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Shorshe_Ilish.jpg |
+| chingri-malai-curry | Chingri Malai Curry.jpg | CosmicEmperor | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Chingri_Malai_Curry.jpg |
+| kosha-mangsho | KoshaMangsho.JPG | Maccess Corporation | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | https://commons.wikimedia.org/wiki/File:KoshaMangsho.JPG |
+| daab-chingri | Daab Chingri.jpg | Indu72 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Daab_Chingri.jpg |
+| kolkata-mutton-biryani | Kolkata mutton biryani.jpg | DeepanjanGhosh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Kolkata_mutton_biryani.jpg |
+| dhokar-dalna | Dhokar dalna.jpg | Silvereeds | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Dhokar_dalna.jpg |
+| beguni | Beguni.jpg | Ferdous | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Beguni.jpg |
+| mishti-doi | Mishti Doi.jpg | Kirti Poddar | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Mishti_Doi.jpg |
+| chomchom | Chomchom.jpg | NafSadh | [Public domain]() | https://commons.wikimedia.org/wiki/File:Chomchom.jpg |
+| patishapta | Patishapta.jpg | Riya Chattopadhyay | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Patishapta.jpg |
+| dalma | Dalma.jpg | Raseswari | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Dalma.jpg |
+| macha-besara | Macha Besara.jpg | B.Sunita M | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Macha_Besara.jpg |
+| dahi-bara-aloo-dum | Dahibara Aloodum.jpg | Ashwas priya | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Dahibara_Aloodum.jpg |
+| kakara-pitha | Kakara pitha.jpg | ଜଗଦୀଶ ଉତ୍ତରକବାଟ | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Kakara_pitha.jpg |
+| undhiyu | Undhiyu.jpg | Jatan1992 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Undhiyu.jpg |
+| khandvi | Khandvi.jpg | w:User:Pmahale | [Public domain]() | https://commons.wikimedia.org/wiki/File:Khandvi.jpg |
+| mohanthal | Mohanthal.jpg | Dkgohil | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Mohanthal.jpg |
+| basundi | Basundi.jpg | Thamizhpparithi Maari | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Basundi.jpg |
+| sukhdi | Sukhdi.jpg | Hamzaghanchi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Sukhdi.jpg |
+| laal-maas | Laal-Maans.jpg | Hamzaghanchi | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Laal-Maans.jpg |
+| ker-sangri | Ker Sangri.jpg | AKSHRAJJODHA | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Ker_Sangri.jpg |
+| missi-roti | Missi Roti.jpg | Sumit Surai | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Missi_Roti.jpg |
+| pyaaz-kachori | Pyaaz Kachori.jpg | Sushant.raj0 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Pyaaz_Kachori.jpg |
+| dal-kachori | Kachori.jpg | Terren Peterson | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | https://commons.wikimedia.org/wiki/File:Kachori.jpg |
+| ghevar | Ghevar.jpg | Vinayakgupta4 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Ghevar.jpg |
+| balushahi | Balushahi.jpg | Kirti Poddar | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | https://commons.wikimedia.org/wiki/File:Balushahi.jpg |
+| imarti | Imarti.jpg | S6uruchi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Imarti.jpg |
+| thalipeeth | Thalipeeth.jpg | Archana Joshi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Thalipeeth.jpg |
+| batata-vada | Batata Vada.jpg | Meena Kadri (Meanest Indian) from Glasgow, Scotland | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Batata_Vada.jpg |
+| malvani-chicken-curry-with-vade | Kombdi Vade.jpg | Wikipal19 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Kombdi_Vade.jpg |
+| kheema-pav | Kheema Pav.jpg | Dr. Vinay Satish Parmar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Kheema_Pav.jpg |
+| ukdiche-modak | Ukdiche Modak.jpg | Rambhade | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Ukdiche_Modak.jpg |
+| sheera | Sheera.jpg | Samir Nar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Sheera.jpg |
+| karanji | Karanji.jpg | গীতাশ্ৰী গগৈ আপ্তে | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Karanji.jpg |
+| chicken-xacuti | Chicken Xacuti.jpg | Ramakrishna Reddy Yekulla | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | https://commons.wikimedia.org/wiki/File:Chicken_Xacuti.jpg |
+| bebinca | Bebinca.jpg | Kguirnela at English Wikipedia | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | https://commons.wikimedia.org/wiki/File:Bebinca.jpg |
+| amritsari-kulcha-with-chole | Amritsari Kulcha.jpg | Vivekvaid | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Amritsari_Kulcha.jpg |
+| kadai-chicken | Kadai Chicken.jpg | Sharnab neogi | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Kadai_Chicken.jpg |
+| kadai-paneer | Kadai paneer.jpg | Mahendra7148 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Kadai_paneer.jpg |
+| shahi-paneer | Shahi paneer.jpg | Abhishek78905 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Shahi_paneer.jpg |
+| malai-kofta | Malai Kofta.jpg | SauceSupreme | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Malai_Kofta.jpg |
+| aloo-gobhi-adraki | Aloo gobi.jpg | Unknown | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | https://commons.wikimedia.org/wiki/File:Aloo_gobi.jpg |
+| garlic-naan | Garlic naan.jpg | Soumyasmita Mallick | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Garlic_naan.jpg |
+| pinni | Pinni.jpg | Cookingwithsapana | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Pinni.jpg |
+| methi-maaz | Maithi Maaz Kashmiri.jpg | Officialthor31 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Maithi_Maaz_Kashmiri.jpg |
+| litti-chokha | Litti Chokha.jpg | Amrita Nityanand Singh | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Litti_Chokha.jpg |
+| thekua | Thekua.jpg | Janak Bhatta | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Thekua.jpg |
+| anarsa | Anarsa.jpg | Ukr07 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Anarsa.jpg |
+| bihari-malpua | Malpua.jpg | ampersandyslexia | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | https://commons.wikimedia.org/wiki/File:Malpua.jpg |
+| til-pitha | Til Pitha.jpg | NabaJyoti | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Til_Pitha.jpg |
+| jadoh | Jadoh.jpg | Wann Majaw | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | https://commons.wikimedia.org/wiki/File:Jadoh.jpg |
+| gyathuk | Thukpa.jpg | Lillottama | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Thukpa.jpg |
+| momos-with-dalle-chutney | Momos.jpg | Delhifoodwalks | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Momos.jpg |
+| dahi-puri | Dahi puri.jpg | secretlondon123 from London, England | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | https://commons.wikimedia.org/wiki/File:Dahi_puri.jpg |
+| sev-puri | Sev puri.jpg | Riyaabhalla | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Sev_puri.jpg |
+| samosa-chaat | Samosa chaat.jpg | Arpita Kulkarni | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Samosa_chaat.jpg |
+| raj-kachori | Raj Kachori.jpg | Ashok Kumar P S | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Raj_Kachori.jpg |
+| matar-kulcha | Matar Kulcha.jpg | Namittt | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Matar_Kulcha.jpg |
+| masala-puri | Masala puri.jpg | Kaushik AP | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Masala_puri.jpg |
+| churumuri | Churumuri.jpg | Mallikarjunasj | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Churumuri.jpg |
+| ghugni-chaat | Ghugni.jpg | Notoutofthebox | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Ghugni.jpg |
+| tawa-pulao | Tawa Pulao.jpg | DreamyFlutura11 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Tawa_Pulao.jpg |
+| bun-maska | Bun maska.jpg | Ankitaojha222 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Bun_maska.jpg |
+| keema-samosa | Bohra Style Keema Samosa.jpg | Nuruddin.bahar | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Bohra_Style_Keema_Samosa.jpg |
+| sundal | Sundal.jpg | Ashok Kumar P S | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Sundal.jpg |
+| kala-jamun | Kala jamun.jpg | Patelaahil | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Kala_jamun.jpg |
+| besan-ladoo | Besan ladoo.jpg | Medhi jyoti | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Besan_ladoo.jpg |
+| kalakand | Kalakand.jpg | Randhir | [Public domain]() | https://commons.wikimedia.org/wiki/File:Kalakand.jpg |
+| kulfi-falooda | Falooda.jpg | Ashwin Kumar | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | https://commons.wikimedia.org/wiki/File:Falooda.jpg |
+| badam-halwa | Badam halwa.jpg | REVATHY | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Badam_halwa.jpg |
+| srivilliputhur-palkova | Palkova.jpg | Chozha | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Palkova.jpg |
+| jangiri | Jangiri.jpg | Dineshkumar Ponnusamy | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Jangiri.jpg |
+| sakkarai-pongal | Sakkarai pongal.jpg | Gems Keerthiga | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Sakkarai_pongal.jpg |
+| rava-kesari | Rava Kesari.jpg | Tanyadesigan | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Rava_Kesari.jpg |
+| semiya-payasam | Semiya payasam.jpg | Challiyan at Malayalam Wikipedia | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | https://commons.wikimedia.org/wiki/File:Semiya_payasam.jpg |
+| singori | Singori.jpg | Vinaysharmahbd | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Singori.jpg |
+| rajbhog | Rajbhog.jpg | Geeta ram2003 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Rajbhog.jpg |
+| chikki | Chikki.jpg | User:Randhirreddy | [Public domain]() | https://commons.wikimedia.org/wiki/File:Chikki.jpg |
+| rose-milk | Rose milk.jpg | REVATHY | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Rose_milk.jpg |
+| sol-kadhi | Sol kadhi.jpg | Bhagyashree1501 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Sol_kadhi.jpg |
+| irani-chai | Irani chai.jpg | Praneeth kannegolla | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Irani_chai.jpg |
+| tandoori-chai | Tandoori chai.jpg | Nskjnv | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | https://commons.wikimedia.org/wiki/File:Tandoori_chai.jpg |
+| aam-panna | Aam panna.jpg | Kamalica | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Aam_panna.jpg |
+| jaljeera | Jaljeera.jpg | HchGee14 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Jaljeera.jpg |
+| thandai | Thandai.jpg | Sachindubey4 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Thandai.jpg |
+| badam-milk | Badam milk.jpg | Thamizhpparithi Maari | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Badam_milk.jpg |
+| sugarcane-juice | Sugarcane juice.jpg | Rupika08 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Sugarcane_juice.jpg |
+| classic-cold-coffee | Cold coffee.jpg | Shreya13jain | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Cold_coffee.jpg |
+| thai-iced-tea | Thai iced tea.jpg | Unknown | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Thai_iced_tea.jpg |
+| peach-iced-tea | Iced tea.jpg | Renee Comet (Photographer) | [Public domain]() | https://commons.wikimedia.org/wiki/File:Iced_tea.jpg |
+| classic-maple-butter-pancakes | Pancakes.jpg | No machine-readable author provided. Dbenbenn assumed (based on copyright claims). | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) | https://commons.wikimedia.org/wiki/File:Pancakes.jpg |
+| farm-fresh-veg-pizza | Vegetarian pizza.jpg | Food Recipes | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Vegetarian_pizza.jpg |
+| pepperoni-pizza | Pepperoni pizza.jpg | Unknown | [Public domain]() | https://commons.wikimedia.org/wiki/File:Pepperoni_pizza.jpg |

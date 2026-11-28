@@ -804,11 +804,11 @@
 
       <div class="box"><h3>💡 Bae's tip</h3><p>${esc(d.tip)}</p></div>
 
-      <div class="box" id="reviewsBox"><h3>💬 Reviews</h3>
+      ${d.reviews && d.reviews.rating ? `<div class="box" id="reviewsBox"><h3>💬 Reviews</h3>
         <div class="rating-row"><span class="big-rate">${d.reviews.rating.toFixed(1)}</span><div><span class="rate-pill"><span class="star">★</span> ${d.reviews.rating.toFixed(1)}</span></div></div>
         <p>${esc(d.reviews.summary)}</p>
         <div class="pc"><div><b>👍 People love</b>${d.reviews.loved.map(esc).join("<br>")}</div><div><b>⚠️ Watch out</b>${d.reviews.watch.map(esc).join("<br>")}</div></div>
-      </div>
+      </div>` : ""}
 
       <div class="box"><h3>🎯 Good for people who like</h3><div class="tags">${d.goodFor.map(x => `<span class="tag2 y">${esc(x)}</span>`).join("")}</div></div>
       <div class="box"><h3>🧭 Similar dishes</h3><div class="alt" id="similar">${similar(d).map(s => `<button data-open="${s.id}"><span class="mini-ph ph" style="background:${s.color}">${photo(s)}</span>${esc(s.name)}</button>`).join("")}</div></div>
