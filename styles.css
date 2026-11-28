@@ -87,7 +87,7 @@ h2.section small{font-size:13px;color:var(--muted);font-weight:500;letter-spacin
 
 /* ---------- Search ---------- */
 .search{position:sticky;top:var(--sat);z-index:5;padding:10px max(20px,var(--sar)) 12px max(20px,var(--sal));margin:0 calc(-1 * max(20px,var(--sar))) 0 calc(-1 * max(20px,var(--sal)));background:var(--bg2)}
-.search::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:var(--sat);background:var(--bg2);pointer-events:none}
+.search.stuck::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:var(--sat);background:var(--bg2);pointer-events:none}
 .search-box{position:relative;display:flex;align-items:center;gap:10px;background:var(--surface);border-radius:999px;padding:0 16px 0 18px;height:52px;box-shadow:var(--shadow);border:2px solid transparent;transition:border-color .25s,box-shadow .3s,transform .3s var(--spring)}
 .search-box:focus-within{border-color:var(--accent);box-shadow:0 10px 30px rgba(16,24,64,.12);transform:translateY(-1px)}
 .search-box svg{flex:none;transition:transform .4s var(--spring)}

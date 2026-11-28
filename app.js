@@ -9,7 +9,7 @@
   const DISHES = window.DISHES = window.DISH_ROWS.map(r => {
     const [id, name, emoji, cuisine, cat, ty, di, adventure, t, col, side] = r;
     const d = { id, name, emoji, cuisine, cat, type: TY[ty], diet: DI[di], adventure, taste: {}, color: typeof col === "number" ? PAL[cat][col] : col,
-      photo: { src: `images/${id}.jpg`, thumb: `images/thumb/${id}.jpg` } };
+      photo: { src: `images/${id}.avif`, thumb: `images/thumb/${id}.avif` } };
     TK.forEach((k, i) => d.taste[k] = +t[i]); if (side) d.side = true; return d;
   });
   const byId = Object.fromEntries(DISHES.map(d => [d.id, d]));
@@ -91,13 +91,11 @@
     if (anim) { el.classList.remove(anim); void el.offsetWidth; el.classList.add(anim); setTimeout(() => el.classList.remove(anim), 1900); }
   }
 
-  /* ---------------- Click sounds ----------------
-     Three short tones, made with Web Audio. No audio files.
-     A tap for main buttons, a pop for save / tried, a chime when the quiz lands. */
+  /* ---------------- Interaction sounds ----------------
+     Soft synthesized sounds, made with Web Audio. No audio files. */
   const SOUND_KEY = "dishcover.sound";
   let soundOn = true;
   try { soundOn = localStorage.getItem(SOUND_KEY) !== "0"; } catch (e) {}
-  const SFX_VOL = 6; // sound-effect loudness boost
   let audioCtx = null;
   function audio() {
     const AC = window.AudioContext || window.webkitAudioContext;
@@ -106,17 +104,32 @@
     if (audioCtx.state === "suspended") audioCtx.resume();
     return audioCtx;
   }
-  function blip(ctx, freq, when, dur, peak) {
+  /* One note: gliding from f0 to f1, quick attack, smooth fade. */
+  function note(ctx, t, f0, f1, dur, peak, type = "sine") {
     const o = ctx.createOscillator();
     const g = ctx.createGain();
-    o.type = "sine";
-    o.frequency.setValueAtTime(freq, when);
-    g.gain.setValueAtTime(0.0001, when);
-    g.gain.exponentialRampToValueAtTime(Math.min(peak * SFX_VOL, 0.4), when + 0.008);
-    g.gain.exponentialRampToValueAtTime(0.0001, when + dur);
+    o.type = type;
+    o.frequency.setValueAtTime(f0, t);
+    if (f1 !== f0) o.frequency.exponentialRampToValueAtTime(f1, t + dur * 0.7);
+    g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(peak, t + 0.006);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
     o.connect(g); g.connect(ctx.destination);
-    o.start(when); o.stop(when + dur + 0.02);
+    o.start(t); o.stop(t + dur + 0.02);
   }
+  /* A bell-like note: the tone plus a quiet, shorter overtone. */
+  function bell(ctx, t, f, dur, peak) {
+    note(ctx, t, f, f, dur, peak);
+    note(ctx, t, f * 2.76, f * 2.76, dur * 0.35, peak * 0.18);
+  }
+  const SFX = {
+    tap: (c, t) => note(c, t, 620, 330, 0.055, 0.2, "triangle"),
+    like: (c, t) => { note(c, t, 330, 880, 0.11, 0.24); bell(c, t + 0.075, 1318, 0.22, 0.1); },
+    unlike: (c, t) => note(c, t, 520, 240, 0.13, 0.18),
+    tried: (c, t) => [659, 831, 988, 1318].forEach((f, i) => bell(c, t + i * 0.065, f, 0.26, 0.14)),
+    chime: (c, t) => [523, 659, 784, 1047].forEach((f, i) => bell(c, t + i * 0.09, f, 0.42, 0.14)),
+    bae: (c, t) => { note(c, t, 700, 1050, 0.09, 0.16); note(c, t + 0.1, 900, 1400, 0.11, 0.14); }
+  };
   let lastSound = 0;
   function playClick(kind) {
     if (!soundOn) return;
@@ -125,19 +138,18 @@
     const now = performance.now();
     if (now - lastSound < 45) return;
     lastSound = now;
-    const run = () => {
-      const t = ctx.currentTime;
-      if (kind === "pop") { blip(ctx, 494, t, 0.07, 0.05); blip(ctx, 740, t + 0.045, 0.09, 0.035); }
-      else if (kind === "chime") { blip(ctx, 523, t, 0.12, 0.045); blip(ctx, 784, t + 0.09, 0.16, 0.035); }
-      else blip(ctx, 880, t, 0.045, 0.04);
-    };
+    const run = () => (SFX[kind] || SFX.tap)(ctx, ctx.currentTime);
     if (ctx.state === "running") run();
     else ctx.resume().then(run).catch(() => {});
   }
   function soundFor(target) {
+    if (target.closest("#homeMascot")) return "bae";
     const btn = target.closest("button, .card[data-id], .dotd[data-id]");
     if (!btn || btn.disabled) return null;
-    if (btn.matches("[data-like], #sheetLike, #triedBtn")) return "pop";
+    /* Read before the click is handled, so "pressed" is the old state. */
+    const pressed = btn.getAttribute("aria-pressed") === "true" || btn.classList.contains("on");
+    if (btn.matches("[data-like], #sheetLike")) return pressed ? "unlike" : "like";
+    if (btn.matches("#triedBtn")) return pressed ? "unlike" : "tried";
     if (btn.matches([
       ".tab", "[data-cat]", "[data-veg]", "#moreBtn", ".card[data-id]", ".dotd[data-id]",
       "#quizBanner", "#surpriseBtn", ".opt", "[data-seg]", "[data-tab-go]",
@@ -226,10 +238,14 @@
   let cat = "all", vegOnly = false, query = "";
   const tips = [
     "Hi, I'm <b>Bae</b>! 👋 Seen a dish name you don't know? Search it and I'll explain.",
-    "Tap any dish to see its <b>taste</b>, <b>reviews</b> and <b>how to eat it</b>.",
-    "Tip: tap the 🔊 pronunciation so you can order with confidence!",
-    "Can't choose? Try the <b>Help me choose</b> quiz below.",
-    "Tap ♥ to save dishes you want to try next time."
+    "Tap any dish to see its <b>taste</b>, <b>ingredients</b> and <b>how to eat it</b>.",
+    "Search by taste or diet too. Try <b>spicy veg</b> or <b>sweet drinks</b>.",
+    "Can't choose? Try the <b>Help me choose</b> quiz, or tap <b>🎲 Random</b>.",
+    "Tap ♥ to save dishes you want to try next time.",
+    "In Saved, <b>press and hold</b> a dish to put it in a collection.",
+    "Tried something new? Tap <b>I tried it</b> on its page to keep count.",
+    "Open a dish and tap <b>Food ID card</b> to make a card you can share.",
+    "New phone? <b>Export a backup</b> from your Profile."
   ];
   let tipI = 0;
   function sayHome(html, expr = "happy", anim) {
@@ -889,7 +905,18 @@
   }
   function closeSheet() {
     $("#sheet").classList.remove("show"); $("#scrim").classList.remove("show"); $("#phone").classList.remove("sheet-open");
-    currentId = null; refreshViews();
+    currentId = null;
+    /* Don't rebuild the home list: that replays every card's fade-in and drops "Show more". */
+    if (activeTab === "home") return syncTriedBadges();
+    refreshViews();
+    $$("#screen-saved .grid").forEach(g => g.classList.add("quiet"));
+  }
+  function syncTriedBadges() {
+    $$("#grid .card[data-id]").forEach(card => {
+      const badge = $(".tried-badge", card), tried = isTried(card.dataset.id);
+      if (tried && !badge) $(".thumb", card).insertAdjacentHTML("afterend", `<span class="tried-badge">✓ Tried</span>`);
+      else if (!tried && badge) badge.remove();
+    });
   }
   // drag-down to close
   (function () {
@@ -1185,7 +1212,7 @@
       if (!card || savedSeg !== "liked" || e.target.closest("button")) return;
       x0 = e.clientX; y0 = e.clientY;
       clearTimeout(lpT);
-      lpT = setTimeout(() => { lpFired = Date.now(); playClick("pop"); if (navigator.vibrate) try { navigator.vibrate(15); } catch (er) {} openColPicker(card.dataset.id); }, 550);
+      lpT = setTimeout(() => { lpFired = Date.now(); playClick("like"); if (navigator.vibrate) try { navigator.vibrate(15); } catch (er) {} openColPicker(card.dataset.id); }, 550);
     });
     const cancel = () => clearTimeout(lpT);
     box.addEventListener("pointerup", cancel); box.addEventListener("pointercancel", cancel); box.addEventListener("pointerleave", cancel);
@@ -1433,6 +1460,13 @@
   $("#search").addEventListener("input", onSearch);
   $("#clearSearch").onclick = e => { e.preventDefault(); const s = $("#search"); s.value = ""; onSearch({ target: s }); s.focus(); };
   $("#homeMascot").onclick = nextTip;
+  /* Mark the search bar while it is stuck to the top (see .search.stuck). */
+  document.addEventListener("scroll", () => {
+    const s = $(".search"), box = s.closest(".screen") || document.documentElement;
+    const gap = s.getBoundingClientRect().top - Math.max(box.getBoundingClientRect().top, 0);
+    const stickAt = (parseFloat(getComputedStyle(s).top) || 0) + (parseFloat(getComputedStyle(box).paddingTop) || 0);
+    s.classList.toggle("stuck", gap <= stickAt + 1);
+  }, { capture: true, passive: true });
   $("#quizBanner").onclick = () => { qi = 0; answers = {}; showTab("quiz"); };
 
   /* ---------------- Random picker with constraints ----------------
