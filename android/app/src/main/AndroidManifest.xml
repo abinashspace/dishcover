@@ -12,6 +12,7 @@
 
     <application
         android:allowBackup="false"
+        android:enableOnBackInvokedCallback="false"
         android:icon="@drawable/ic_launcher"
         android:label="Dishcover"
         android:roundIcon="@drawable/ic_launcher"
