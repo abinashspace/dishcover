@@ -789,6 +789,7 @@
     }
     openReq++;
     currentId = id; stepIdx = 0; reviewStars = 0;
+    reportAdScreen();
     const mine = state.reviews[id] || [];
     const sc = $("#sheetScroll");
     sc.innerHTML = `
@@ -800,7 +801,7 @@
         <div class="tag">${esc(d.cuisine)}</div><div class="tag diet">${DIET[d.diet]}</div></div>
       ${credit(d)}
       <h2 class="d-name">${esc(d.name)}</h2>
-      <button class="share-card" id="shareCard" type="button">Food ID card</button>
+      <button class="share-card" id="shareCard" type="button">Food ID card<span class="share-hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>Share</span></button>
       <button class="share-card col-add" id="addToCol" type="button">${colsWith(id).length ? "📁 In " + colsWith(id).length + (colsWith(id).length === 1 ? " collection" : " collections") : "📁 Add to collection"}</button>
 
       <div class="box"><h3>🍽️ What is it?</h3><p>${esc(d.what)}</p></div>
@@ -906,10 +907,21 @@
   function closeSheet() {
     $("#sheet").classList.remove("show"); $("#scrim").classList.remove("show"); $("#phone").classList.remove("sheet-open");
     currentId = null;
+    reportAdScreen();
+    adBridge("dishClosed");
     /* Don't rebuild the home list: that replays every card's fade-in and drops "Show more". */
     if (activeTab === "home") return syncTriedBadges();
     refreshViews();
     $$("#screen-saved .grid").forEach(g => g.classList.add("quiet"));
+  }
+  /* ---------------- Ads (Android app only; does nothing in a browser) ---------------- */
+  function adBridge(method, ...args) {
+    const a = window.DishcoverAndroid;
+    if (a && a[method]) try { a[method](...args); } catch (e) {}
+  }
+  /* Banner only on the home list: not on a dish page and not while typing a search. */
+  function reportAdScreen() {
+    adBridge("showBanner", activeTab === "home" && !currentId && document.activeElement !== $("#search"));
   }
   function syncTriedBadges() {
     $$("#grid .card[data-id]").forEach(card => {
@@ -1231,6 +1243,7 @@
     if (t === "saved") renderSaved();
     if (t === "profile") renderProfile();
     if (t === "home") renderGrid();
+    reportAdScreen();
   }
   function refreshCounts() {
     const n = state.liked.length, c = $("#savedCount");
@@ -1460,6 +1473,9 @@
   $("#search").addEventListener("input", onSearch);
   $("#clearSearch").onclick = e => { e.preventDefault(); const s = $("#search"); s.value = ""; onSearch({ target: s }); s.focus(); };
   $("#homeMascot").onclick = nextTip;
+  $("#search").addEventListener("focus", reportAdScreen);
+  $("#search").addEventListener("blur", () => setTimeout(reportAdScreen, 250));
+  setTimeout(reportAdScreen, 0);
   /* Mark the search bar while it is stuck to the top (see .search.stuck). */
   document.addEventListener("scroll", () => {
     const s = $(".search"), box = s.closest(".screen") || document.documentElement;

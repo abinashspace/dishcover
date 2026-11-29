@@ -17,6 +17,9 @@
         android:roundIcon="@drawable/ic_launcher"
         android:theme="@style/AppTheme"
         android:requestLegacyExternalStorage="true">
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="@string/admob_app_id" />
         <activity
             android:name=".MainActivity"
             android:configChanges="orientation|screenSize|keyboardHidden"

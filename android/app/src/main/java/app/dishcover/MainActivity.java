@@ -21,6 +21,8 @@ import android.webkit.WebChromeClient;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
 import android.widget.Toast;
 
 import java.io.File;
@@ -32,6 +34,8 @@ import java.util.Locale;
 public class MainActivity extends Activity {
     private static final int FILE_CHOOSER = 1001;
     private WebView web;
+    private Ads ads;
+    private LinearLayout root;
     private ValueCallback<Uri[]> fileCallback;
     private int barTop, barBottom, barLeft, barRight;
 
@@ -90,7 +94,20 @@ public class MainActivity extends Activity {
                 return true;
             }
         });
-        setContentView(web);
+        /* The banner sits in its own strip under the page, so it never covers content. */
+        root = new LinearLayout(this);
+        root.setOrientation(LinearLayout.VERTICAL);
+        root.setBackgroundColor(android.graphics.Color.WHITE);
+        root.addView(web, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
+        FrameLayout adSlot = new FrameLayout(this);
+        adSlot.setVisibility(View.GONE);
+        LinearLayout.LayoutParams slotParams = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
+        /* A gap above the ad helps prevent accidental taps on the bottom navigation. */
+        slotParams.topMargin = (int) (8 * getResources().getDisplayMetrics().density);
+        root.addView(adSlot, slotParams);
+        setContentView(root);
+        ads = new Ads(this, adSlot, savedInstanceState == null, this::applyBottomSpace);
         if (Build.VERSION.SDK_INT >= 30) {
             web.setOnApplyWindowInsetsListener((v, insets) -> {
                 android.graphics.Insets bars = insets.getInsets(WindowInsets.Type.systemBars());
@@ -98,7 +115,7 @@ public class MainActivity extends Activity {
                 barTop = bars.top;
                 barRight = bars.right;
                 barBottom = bars.bottom;
-                pushSafeArea();
+                applyBottomSpace();
                 return insets;
             });
             web.requestApplyInsets();
@@ -113,6 +130,30 @@ public class MainActivity extends Activity {
         return true;
     }
 
+    /** With the banner showing, it sits above the system bar and the page needs no bottom inset. */
+    private void applyBottomSpace() {
+        root.setPadding(0, 0, 0, ads != null && ads.bannerVisible() ? barBottom : 0);
+        pushSafeArea();
+    }
+
+    @Override
+    protected void onPause() {
+        if (ads != null) ads.pause();
+        super.onPause();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (ads != null) ads.resume();
+    }
+
+    @Override
+    protected void onDestroy() {
+        if (ads != null) ads.destroy();
+        super.onDestroy();
+    }
+
     private void pushSafeArea() {
         if (web == null) return;
         float density = getResources().getDisplayMetrics().density;
@@ -122,7 +163,7 @@ public class MainActivity extends Activity {
                 "document.documentElement.style.setProperty('--sab','%.1fpx');" +
                 "document.documentElement.style.setProperty('--sal','%.1fpx');" +
                 "document.documentElement.style.setProperty('--sar','%.1fpx');",
-                barTop / density, barBottom / density, barLeft / density, barRight / density);
+                barTop / density, (ads != null && ads.bannerVisible() ? 0 : barBottom) / density, barLeft / density, barRight / density);
         web.evaluateJavascript(js, null);
     }
 
@@ -156,6 +197,16 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void exportBackup(String json) {
             runOnUiThread(() -> saveBackup(json));
+        }
+
+        @JavascriptInterface
+        public void showBanner(boolean wanted) {
+            runOnUiThread(() -> { if (ads != null) ads.showBanner(wanted); });
+        }
+
+        @JavascriptInterface
+        public void dishClosed() {
+            runOnUiThread(() -> { if (ads != null) ads.dishClosed(); });
         }
 
         @JavascriptInterface
