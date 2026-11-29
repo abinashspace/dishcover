@@ -4,6 +4,7 @@ import android.app.Activity;
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.util.DisplayMetrics;
+import android.util.Log;
 import android.view.View;
 import android.widget.FrameLayout;
 
@@ -25,6 +26,8 @@ import java.util.Locale;
 /** Banner on the home screen and an occasional full-screen ad after closing a dish.
  *  The ad IDs are in res/values/ads.xml. */
 class Ads {
+    private static final String TAG = "DishcoverAds";
+
     /* ---- Full-screen ad limits: change these numbers to change how often it shows. ---- */
     private static final int EVERY_N_CLOSES = 5;
     private static final long MIN_GAP_MS = 3 * 60 * 1000L;
@@ -58,8 +61,14 @@ class Ads {
         banner.setAdListener(new AdListener() {
             @Override
             public void onAdLoaded() {
+                Log.i(TAG, "banner loaded");
                 bannerLoaded = true;
                 updateBanner();
+            }
+
+            @Override
+            public void onAdFailedToLoad(LoadAdError error) {
+                Log.w(TAG, "banner failed: " + error.getCode() + " " + error.getMessage());
             }
         });
         slot.addView(banner);
@@ -92,11 +101,13 @@ class Ads {
                     public void onAdLoaded(InterstitialAd ad) {
                         loading = false;
                         interstitial = ad;
+                        Log.i(TAG, "interstitial loaded");
                     }
 
                     @Override
                     public void onAdFailedToLoad(LoadAdError error) {
                         loading = false;
+                        Log.w(TAG, "interstitial failed: " + error.getCode() + " " + error.getMessage());
                     }
                 });
     }

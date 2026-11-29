@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- REAL AdMob IDs. Used only by release builds; they override src/main/res/values/ads.xml.
+         Never tap your own live ads. -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-6015297213763776~3481308258</string>
+    <string name="ad_unit_banner" translatable="false">ca-app-pub-6015297213763776/1829315236</string>
+    <string name="ad_unit_interstitial" translatable="false">ca-app-pub-6015297213763776/4263906886</string>
+</resources>
