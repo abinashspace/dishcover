@@ -1369,7 +1369,8 @@
         <p class="data-note">Your name, likes, and reviews stay on this phone. There is no account. Export a file to keep a backup, then import it here or on another phone.</p>
         <div class="data-actions"><button class="pill-btn" id="pfExport" type="button">Export</button><button class="pill-btn" id="pfImport" type="button">Import</button></div>
         <input id="pfFile" type="file" accept="application/json,.json,text/plain,application/octet-stream" hidden>
-      </div>`;
+      </div>
+      <a class="privacy-link" href="https://abinashspace.github.io/privacy-policies/dishcover/" target="_blank" rel="noopener">Privacy policy</a>`;
     $("#pfName").value = p.name;
     $("#pfAge").value = p.age;
     $("#pfBio").value = p.bio;
